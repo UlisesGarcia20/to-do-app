@@ -53,8 +53,8 @@ jobs:
                   "command": "npx",
                   "args": [
                     "@playwright/mcp@latest",
-                    "--alowed-origins",
-                    "localhost:3000;cdn.tailwindcss.com;esm.sh",
+                    "--allowed-origins",
+                    "localhost:3000;cdn.tailwindcss.com;esm.sh"
                   ]
                 }
               }
