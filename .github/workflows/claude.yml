@@ -32,8 +32,8 @@ jobs:
 
       - name: Project Setup
         run: |
-          npm run setup
-          npm run dev
+          npm install
+          npm run dev &
 
       - name: Run Claude Code
         id: claude
