@@ -1,7 +1,7 @@
 'use client'
 
 import { useTheme } from 'next-themes'
-import { Sun, Moon, Monitor } from 'lucide-react'
+import { Sun, Moon } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 export function ThemeToggle() {
@@ -9,7 +9,6 @@ export function ThemeToggle() {
 
   const options = [
     { value: 'light', icon: Sun, label: 'Light theme' },
-    { value: 'system', icon: Monitor, label: 'System theme' },
     { value: 'dark', icon: Moon, label: 'Dark theme' },
   ] as const
 
