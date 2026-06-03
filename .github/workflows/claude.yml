@@ -40,24 +40,3 @@ jobs:
         uses: anthropics/claude-code-action@v1
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
-
-          custom_instructions: |
-            The project is already set up with all dependencies installed.
-            The server is already running at localhost:3000. Logs from it are beign written to logs.txt.
-            If needed, use the mcp__playwright set of tools to launch a browser and interact with the app.
-
-          mcp_config: |
-            {
-              "mcpServers": {
-                "playwright": {
-                  "command": "npx",
-                  "args": [
-                    "@playwright/mcp@latest",
-                    "--allowed-origins",
-                    "localhost:3000;cdn.tailwindcss.com;esm.sh"
-                  ]
-                }
-              }
-            }
-
-          allowed_tools: "Bash(npm:*),mcp__playwright__browser_launch,mcp__playwright__browser_close,mcp__playwright__page_screenshot,mcp__playwright__page_click,mcp__playwright__page_fill,mcp__playwright__page_goto,mcp__playwright__page_text_content,mcp__playwright__browser_snapshot,mcp__playwright__browser_click"
