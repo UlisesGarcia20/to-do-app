@@ -32,6 +32,8 @@ const SAMPLE_TASKS: Task[] = [
 
 export default function Page() {
   const [tasks, setTasks] = useState<Task[]>(SAMPLE_TASKS)
+  const [isLoading, setIsLoading] = useState(false)
+  const [error, setError] = useState<string | null>(null)
 
   return (
     <div className="min-h-screen bg-background">
